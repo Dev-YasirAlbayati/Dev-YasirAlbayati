@@ -74,15 +74,17 @@ I'm starting my journey from the fundamentals, focusing on understanding how thi
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Dev-YasirAlbayati&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Dev-YasirAlbayati&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-YasirAlbayati&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-YasirAlbayati&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
 
 </div>
+
 
 ---
 
