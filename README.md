@@ -4,7 +4,7 @@
 
 <img src="./assets/banner.png" width="100%" alt="Yaser Albayati Cyber Tech Banner"/>
 
-# 👨‍💻 YASER ALBAYATI
+# 👨‍💻 YASER TAHA AL BAYATI
 
 ### SOFTWARE ENGINEER IN THE MAKING
 
